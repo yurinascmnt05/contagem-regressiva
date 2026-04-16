@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Regressiva</title>
+</head>
+<body>
+    <div class="desktop-overlay">
+        <div class="window-aero">
+            <div class="title-bar">
+                <span class="title">Contagem Regressiva</span>
+                <div class="controls">
+                    <button>_</button>
+                    <button>□</button>
+                    <button class="close">×</button>
+                </div>
+            </div>
+            <div class="content">
+                <div class="controls-row">
+                    <input type="datetime-local" id="targetDate">
+                    <button id="btnSet" class="win7-button">OK</button>
+                </div>
+                
+                <div class="timer-display" id="timer">
+                    <div class="time-block"><span id="days">00</span><p>Dias</p></div>
+                    <div class="time-block"><span id="hours">00</span><p>Horas</p></div>
+                    <div class="time-block"><span id="minutes">00</span><p>Minutos</p></div>
+                    <div class="time-block"><span id="seconds">00</span><p>Segundos</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
