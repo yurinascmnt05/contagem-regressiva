@@ -28,6 +28,3 @@ Uma aplicação de contagem regressiva personalizada com a interface **Aero Glas
 * **Vanilla JS** (A lógica por trás das contas matemáticas 🧮)
 
 ---
-
-## 📂 Installation_Guide
-Para rodar este "widget" no seu PC:
